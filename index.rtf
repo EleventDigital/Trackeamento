@@ -1,0 +1,275 @@
+{\rtf1\ansi\deff0\deflang1033\plain\fs24\fet1
+{\fonttbl
+{\f0\fswiss Helvetica;}
+}
+{\info
+{\createim\yr2025\mo9\dy4\hr13\min16}
+}
+
+\hyphauto1\paperw12247\paperh15819\margl1440\margr1440\margt1440\margb1440
+\slmult0\ltrpar\li0
+{\b\i0\fs28
+Mentoria Elevent Digital | Trackeamento
+}
+\par\pard\plain
+\slmult0\ltrpar\li200
+{\b0\i0\fs24
+O Que \u233\'3f Trackeamento?
+}
+\par\pard\plain
+\slmult0\ltrpar\li400
+{\b0\i0\fs24
+Trackeamento \u233\'3f o processo de coletar dados sobre a navega\u231\'3f\u227\'3fo e a\u231\'3f\u245\'3fes do usu\u225\'3frio em um site. No e-commerce, ele \u233\'3f fundamental para entender:  Quem entra (origem do tr\u225\'3ffego, campanha, dispositivo).  O que faz (visualiza produtos, adiciona ao carrinho, inicia checkout).  Onde desiste (abandono em carrinho ou checkout).  Quem compra (convers\u227\'3fo final).  Esses dados alimentam ferramentas como Google Analytics, Meta Ads e relat\u243\'3frios internos \u8212\'3f permitindo decis\u245\'3fes baseadas em dados reais.
+}
+\par\pard\plain
+\slmult0\ltrpar\li200
+{\b0\i0\fs24
+Data Layer
+}
+\par\pard\plain
+\slmult0\ltrpar\li400
+{\b0\i0\fs24
+O que \u233\'3f o Data Layer?
+}
+\par\pard\plain
+\slmult0\ltrpar\li600
+{\b0\i0\fs24
+\u201\'3f a \u8220\'3fcamada de dados\u8221\'3f que conversa entre o site e o GTM.  Permite enviar informa\u231\'3f\u245\'3fes estruturadas (ex.: ID do produto, valor do carrinho, forma de pagamento).  Essencial para trackear eventos de e-commerce.
+}
+\par\pard\plain
+\slmult0\ltrpar\li600
+{\b0\i0\fs24
+Imagina que o site \u233\'3f uma escola e cada vez que acontece algo (um aluno entra, pega o lanche, entrega a li\u231\'3f\u227\'3fo), algu\u233\'3fm precisa anotar no caderno da professora para depois mostrar para os pais.  Esse caderno \u233\'3f o Data Layer.  Ele guarda informa\u231\'3f\u245\'3fes sobre tudo que acontece no site para que o Google Tag Manager (GTM) e outras ferramentas possam ler.
+}
+\par\pard\plain
+\slmult0\ltrpar\li400
+{\b0\i0\fs24
+Como Funciona o Data Layer
+}
+\par\pard\plain
+\slmult0\ltrpar\li600
+{\b0\i0\fs24
+O Data Layer \u233\'3f basicamente uma caixa de informa\u231\'3f\u245\'3fes organizada. Quando algo acontece no site (ex.: um usu\u225\'3frio adiciona um vestido ao carrinho), o site escreve isso dentro do Data Layer.
+}
+\par\pard\plain
+\slmult0\ltrpar\li800
+{\b0\i0\fs24
+\{   "event": "add_to_cart",   "ecommerce": \{     "items": [       \{         "id": "123",         "name": "Vestido Floral",         "price": 199.90,         "quantity": 1       \}     ]   \} \}
+}
+\par\pard\plain
+\slmult0\ltrpar\li400
+{\b0\i0\fs24
+Como Ler o Data Layer
+}
+\par\pard\plain
+\slmult0\ltrpar\li600
+{\b0\i0\fs24
+Dentro do Data Layer, temos algumas "coisas" chamadas **"Array", Objeto, "Matriz", "[", "\{" e ","**
+}
+\par\pard\plain
+\slmult0\ltrpar\li800
+{\b0\i0\fs24
+Array - [ ]
+}
+\par\pard\plain
+\slmult0\ltrpar\li1000
+{\b0\i0\fs24
+Um array \u233\'3f como uma lista de coisas, em ordem.  Pense como uma fila de clientes na loja.
+}
+\par\pard\plain
+\slmult0\ltrpar\li1000
+{\b0\i0\fs24
+Exemplo
+}
+\par\pard\plain
+\slmult0\ltrpar\li1200
+{\b0\i0\fs24
+[   "camisa",   "cal\u231\'3fa",   "vestido" ]
+}
+\par\pard\plain
+\slmult0\ltrpar\li1400
+{\b0\i0\fs24
+Aqui temos uma lista (array) com 3 produtos.  O primeiro da fila \u233\'3f "camisa", o segundo "cal\u231\'3fa", o terceiro "vestido".  No Data Layer, arrays servem para guardar v\u225\'3frios itens de uma vez, como todos os produtos de um carrinho.
+}
+\par\pard\plain
+\slmult0\ltrpar\li800
+{\b0\i0\fs24
+Objeto - \{ \}
+}
+\par\pard\plain
+\slmult0\ltrpar\li1000
+{\b0\i0\fs24
+Um objeto \u233\'3f uma caixinha organizada de informa\u231\'3f\u245\'3fes. Pense como uma ficha de produto, que mostra detalhes.
+}
+\par\pard\plain
+\slmult0\ltrpar\li1000
+{\b0\i0\fs24
+Exemplo
+}
+\par\pard\plain
+\slmult0\ltrpar\li1200
+{\b0\i0\fs24
+\{   "id": "123",   "name": "Vestido Floral",   "price": 199.90 \}
+}
+\par\pard\plain
+\slmult0\ltrpar\li1400
+{\b0\i0\fs24
+Tudo que est\u225\'3f entre \{ \} pertence a esse produto.  Ele tem um id, um nome e um pre\u231\'3fo.  No Data Layer, usamos objetos para descrever cada coisa (um produto, um pedido, um usu\u225\'3frio).
+}
+\par\pard\plain
+\slmult0\ltrpar\li800
+{\b0\i0\fs24
+Matriz - [ ], \{ \}, e ,
+}
+\par\pard\plain
+\slmult0\ltrpar\li1000
+{\b0\i0\fs24
+Uma matriz \u233\'3f um array cheio de objetos. Pense como um carrinho de compras: ele \u233\'3f uma lista (array) e cada produto dentro \u233\'3f uma ficha (objeto).
+}
+\par\pard\plain
+\slmult0\ltrpar\li1000
+{\b0\i0\fs24
+Exemplo
+}
+\par\pard\plain
+\slmult0\ltrpar\li1200
+{\b0\i0\fs24
+[   \{     "id": "123",     "name": "Vestido Floral",     "price": 199.90   \},   \{     "id": "456",     "name": "Cal\u231\'3fa Jeans",     "price": 149.90   \} ]
+}
+\par\pard\plain
+\slmult0\ltrpar\li1400
+{\b0\i0\fs24
+Aqui temos um array com dois objetos (dois produtos).  O GTM pode acessar cada item separadamente:  O primeiro [0].name = "Vestido Floral"  O segundo [1].name = "Cal\u231\'3fa Jeans"
+}
+\par\pard\plain
+\slmult0\ltrpar\li800
+{\b0\i0\fs24
+Como Ler Isso no GTM
+}
+\par\pard\plain
+\slmult0\ltrpar\li1000
+{\b0\i0\fs24
+Quando o Data Layer dispara um evento, ele joga essas informa\u231\'3f\u245\'3fes na \u8220\'3fcaixa\u8221\'3f.  No GTM voc\u234\'3f cria uma vari\u225\'3fvel que l\u234\'3f dentro do caminho.
+}
+\par\pard\plain
+\slmult0\ltrpar\li1000
+{\b0\i0\fs24
+Exemplo
+}
+\par\pard\plain
+\slmult0\ltrpar\li1200
+{\b0\i0\fs24
+\{   "event": "add_to_cart",   "ecommerce": \{     "items": [       \{         "id": "123",         "name": "Vestido Floral",         "price": 199.90       \}     ]   \} \}
+}
+\par\pard\plain
+\slmult0\ltrpar\li1400
+{\b0\i0\fs24
+Evento: add_to_cart (algu\u233\'3fm adicionou ao carrinho).  Caminho para nome do produto: ecommerce.items[0].name \u8594\'3f "Vestido Floral".  Caminho para pre\u231\'3fo: ecommerce.items[0].price \u8594\'3f 199.90.
+}
+\par\pard\plain
+\slmult0\ltrpar\li400
+{\b0\i0\fs24
+Especifica\u231\'3f\u245\'3fes do Data Layer
+}
+\par\pard\plain
+\slmult0\ltrpar\li600
+{\b0\i0\fs24
+Conseguimos pegar um item espec\u237\'3ffico de uma matriz e n\u227\'3fo ela toda (se quisermos).
+}
+\par\pard\plain
+\slmult0\ltrpar\li600
+{\b0\i0\fs24
+Sempre que um Array vai se iniciar, ele provavelmente ter\u225\'3f algo como "Index 1" de come\u231\'3fo, mas na hora da constru\u231\'3f\u227\'3fo da vari\u225\'3fvel, devemos sempre preencher como 1 digito anterior, no caso, seria o "0".
+}
+\par\pard\plain
+\slmult0\ltrpar\li200
+{\b0\i0\fs24
+Como Fazer na Pr\u225\'3ftica
+}
+\par\pard\plain
+\slmult0\ltrpar\li400
+{\b0\i0\fs24
+O processo funciona mais ou menos da seguinte forma:  1) Configuramos o GTM no e-commerce  2) Conectamos as principais informa\u231\'3f\u245\'3fes das ferramentas que queremos analisar, como: Google Ads (ID e r\u243\'3ftulo), Meta Ads (ID do Pixel), GA4 (ID do fluxo), etc.  3) Criamos a primeira Tag que queremos analisar, por exemplo: Compra do Google Ads - Iremos pegar o ID da conta e o r\u243\'3ftulo daquela convers\u227\'3fo (o r\u243\'3ftulo \u233\'3f o que avisar\u225\'3f o Google Ads que tivemos uma convers\u227\'3fo naquela m\u233\'3ftrica). Em seguida, usaremos o acionador recomendado pelo "Debug" do GTM (na maioria das vezes \u233\'3f uma convers\u227\'3fo personalizada). No Google Ads,  podemos usar a Tag como "Remarketing do Google Ads", nela, devemos adicionar algumas informa\u231\'3f\u245\'3fes complementares do Data Layer para complementar a captura\u231\'3f\u227\'3fo de dados, como: Pre\u231\'3fo do Produto, Nome do Produto, ID do Produto, Categoria, etc (devemos sempre colocar as informa\u231\'3f\u245\'3fes complementares do remarketing conforme for solicitado - se pedir "pre\u231\'3fo do produto", devemos captar a informa\u231\'3f\u227\'3fo do Data Layer como "price", por exemplo).  4) Iremos fazer um teste do evento que capturamos atr\u225\'3fves do "Debug" e analisar se todas as informa\u231\'3f\u245\'3fes est\u227\'3fo corretas (evento correto, acionador, data layer, etc).  5) Estando tudo certo, podemos publicar e salvar.
+}
+\par\pard\plain
+\slmult0\ltrpar\li400
+{\b0\i0\fs24
+Voc\u234\'3f tamb\u233\'3fm pode copiar toda a camada de dados, mandar para o GPT e pedir para ele fazer a estrutura\u231\'3f\u227\'3fo da Tag para voc\u234\'3f, lembre-se apenas de dar o maximo de detalhes e informa\u231\'3f\u245\'3fes antes dele criar a estrutura\u231\'3f\u227\'3fo da Tag, depois \u233\'3f apenas copiar e colar.
+}
+\par\pard\plain
+\slmult0\ltrpar\li200
+{\b0\i0\fs24
+Acionadores
+}
+\par\pard\plain
+\slmult0\ltrpar\li400
+{\b0\i0\fs24
+Definem quando a tag dispara.  Exemplos:  Clique no bot\u227\'3fo \u8220\'3fAdicionar ao Carrinho\u8221\'3f.  Visualiza\u231\'3f\u227\'3fo da p\u225\'3fgina de Checkout.  Envio do formul\u225\'3frio de contato.
+}
+\par\pard\plain
+\slmult0\ltrpar\li200
+{\b0\i0\fs24
+Conte\u250\'3fdos para Estudar
+}
+\par\pard\plain
+\slmult0\ltrpar\li400
+{\b0\i0\fs24
+Como Ler Data Layer
+}
+\par\pard\plain
+\slmult0\ltrpar\li600
+{\b0\i0\fs24
+https://www.youtube.com/watch?v=2wQdBShUaGg
+}
+\par\pard\plain
+\slmult0\ltrpar\li400
+{\b0\i0\fs24
+Tags de Remarketing no Google Ads -> Tray
+}
+\par\pard\plain
+\slmult0\ltrpar\li600
+{\b0\i0\fs24
+https://www.youtube.com/watch?v=rV9L42Z4rXE&t=1867s
+}
+\par\pard\plain
+\slmult0\ltrpar\li400
+{\b0\i0\fs24
+Funil Completo do GA4 -> Tray
+}
+\par\pard\plain
+\slmult0\ltrpar\li600
+{\b0\i0\fs24
+https://www.youtube.com/watch?v=Twg_GKHwdWA
+}
+\par\pard\plain
+\slmult0\ltrpar\li200
+{\b0\i0\fs24
+Google Tag Manager
+}
+\par\pard\plain
+\slmult0\ltrpar\li400
+{\b0\i0\fs24
+O GTM \u233\'3f um gerenciador de tags que centraliza todo o trackeamento do site.  Evita depender sempre de desenvolvedores para instalar c\u243\'3fdigos.  Permite criar e ajustar eventos rapidamente.  Integra com Google Analytics, Meta Ads, TikTok, etc.
+}
+\par\pard\plain
+\slmult0\ltrpar\li200
+{\b0\i0\fs24
+Tag
+}
+\par\pard\plain
+\slmult0\ltrpar\li400
+{\b0\i0\fs24
+S\u227\'3fo os \u8220\'3fc\u243\'3fdigos\u8221\'3f que enviam informa\u231\'3f\u245\'3fes para ferramentas externas (GA4, Meta, TikTok).  Exemplo: Tag de \u8220\'3fcompra\u8221\'3f envia o valor da compra para o Google Ads.
+}
+\par\pard\plain
+\slmult0\ltrpar\li200
+{\b0\i0\fs24
+Vari\u225\'3fveis
+}
+\par\pard\plain
+\slmult0\ltrpar\li400
+{\b0\i0\fs24
+S\u227\'3fo os detalhes da a\u231\'3f\u227\'3fo.  Exemplo: Em um clique no produto, as vari\u225\'3fveis podem ser: nome do produto, pre\u231\'3fo, categoria.
+}
+\par\pard\plain
+}
